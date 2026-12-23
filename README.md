@@ -74,3 +74,8 @@ Guides on the site go into more detail: [TFT interface comparison](https://succe
 ## Contact
 
 SuccessLCD is the brand of Hong Kong Success Intelligence Company Limited. For drawings, samples or a custom version of any module above, email sales@successlcd.com or use the [enquiry form](https://successlcd.com/contact/).
+
+
+## Engineering guides
+
+The [index of display engineering guides](guides.md) lists 84 articles on interfaces, driver ICs, segment LCD design, optics and touch, each linked to the full text on successlcd.com.
