@@ -7,6 +7,10 @@ title: Display engineering guides
 An index of the engineering guides published on [successlcd.com](https://successlcd.com/), grouped by topic. Each entry links to the full article. For module references by size, resolution and interface, see the [module index](./) on the home page of this site.
 
 
+## Code
+
+- [SuccessLCD_SevenSegment Arduino library](https://github.com/successlcd/SuccessLCD_SevenSegment): seven-segment character encoding, number formatting and bit-order remapping for LED digits and segment LCDs
+
 ## Calculators
 
 - [TFT pixel clock and interface bandwidth calculator](https://successlcd.com/tft-display-pixel-clock-bandwidth-calculator/): pixel clock, frame-buffer size and RGB, LVDS, MIPI DSI and SPI bandwidth
@@ -26,13 +30,22 @@ An index of the engineering guides published on [successlcd.com](https://success
 - [ESP32 display: SPI, 8080, RGB or MIPI DSI](https://successlcd.com/esp32-display/): which buses each ESP32 chip supports and SPI frame rate limits
 - [LCD controller board: matching one to a TFT panel](https://successlcd.com/lcd-controller-board/): what an HDMI to LVDS or eDP controller board does and when a panel needs one
 - [How to read an LCD datasheet](https://successlcd.com/how-to-read-an-lcd-datasheet/): module spec vs driver IC datasheet, absolute maximum ratings, active vs viewing area
+- [RGB565 vs RGB666 vs RGB888](https://successlcd.com/rgb565-vs-rgb666-vs-rgb888/): color depth on TFT displays
+
 
 ## Driver and controller ICs
 
 - [ILI9341 vs ST7789 vs ILI9488](https://successlcd.com/ili9341-vs-st7789-vs-ili9488/): SPI TFT driver ICs compared by resolution, pixel format, frame time and initialization
+- [ST7789 display driver](https://successlcd.com/st7789-display-driver/): interfaces, init sequence and common problems
+- [GC9A01 display driver](https://successlcd.com/gc9a01-display-driver/): pinout, SPI speed, init sequence and fixes
+- [ILI9488 display driver](https://successlcd.com/ili9488-display-driver/): SPI 18-bit color, speed, init and fixes
+- [ST7796 display driver](https://successlcd.com/st7796-display-driver/): SPI speed, init sequence and ST7796 vs ILI9488
+- [ST7701S display driver](https://successlcd.com/st7701s-display-driver/): RGB + SPI, MIPI DSI, command banks and init
+- [ILI9881C display driver](https://successlcd.com/ili9881c-display-driver/): MIPI DSI lanes, command pages and init
 - [LCD controller and driver ICs](https://successlcd.com/lcd-controller-driver-ic-guide/): segment, character, graphic and TFT driver ICs such as HT1621, HD44780, ST7565 and ILI9341
 - [GT911 touch controller: I2C address, reset and registers](https://successlcd.com/gt911-touch-controller/): address 0x5D or 0x14 set by INT during reset, reset timing, reading points from 0x814E
 - [Touch screen controller: what it does and how to choose one](https://successlcd.com/touch-screen-controller/): capacitive and resistive touch controllers, sensor channels and touch points
+- [CST816S touch controller](https://successlcd.com/cst816s-touch-controller/): I2C address, standby, registers and fixes
 - [I2C character LCD adapters (PCF8574)](https://successlcd.com/i2c-lcd-adapter-pcf8574/): 0x27 vs 0x3F addresses, port-to-pin wiring, 3.3 V levels and troubleshooting
 
 ## TFT sizes and selection
